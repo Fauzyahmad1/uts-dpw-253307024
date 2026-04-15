@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formulir Pendaftaran — PPDB Sekolah Global Nusantara 2026/2027</title>
+  <link rel="stylesheet" href="asset/css/style.css" />
+</head>
+<body>
+
+  <button id="bg-changer-btn"> Ganti Latar</button>
+  <div id="bg-panel">
+    <h4> Atur Background Halaman</h4>
+    <input type="file" id="bg-file-input" accept="image/*" />
+    <div class="bg-presets" id="bg-presets"></div>
+  </div>
+
+  <header>
+    <img src="asset/img/Gambar1.png" >
+  </header>
+
+  <nav>
+    <a href="index.html">Beranda</a>
+    <a href="alur.html">Alur Pendaftaran</a>
+    <a href="form.html">Isi Formulir</a>
+  </nav>
+
+  <main>
+    <div class="main-wrapper">
+
+      <!-- COUNTDOWN MINI -->
+      <div class="countdown-box" style="padding:1rem 1.5rem;">
+        <h3> Formulir Ditutup Dalam</h3>
+        <div class="countdown-timer" id="countdown-timer">
+          <div class="time-unit">
+            <div class="num" id="cd-days">00</div>
+            <div class="label">Hari</div>
+          </div>
+          <div class="time-unit">
+            <div class="num" id="cd-hours">00</div>
+            <div class="label">Jam</div>
+          </div>
+          <div class="time-unit">
+            <div class="num" id="cd-minutes">00</div>
+            <div class="label">Menit</div>
+          </div>
+          <div class="time-unit">
+            <div class="num" id="cd-seconds">00</div>
+            <div class="label">Detik</div>
+          </div>
+        </div>
+        <p class="deadline-text">Batas akhir: <strong>15 Juli 2026, 23:59 WIB</strong></p>
+      </div>
+
+      <div class="card">
+        <h2 class="card-title"> Formulir Biodata Calon Siswa</h2>
+        <p>Mohon isi data berikut dengan benar sesuai dokumen asli. Semua kolom wajib diisi.</p>
+
+        <form id="ppdb-form" onsubmit="return false;" style="margin-top:1.4rem;">
+
+          <div class="form-group">
+            <label for="nama">Nama Lengkap Sesuai Ijazah/Akta:</label>
+            <input type="text" id="nama" name="nama" placeholder="Cth: Budi Santoso" autocomplete="off" />
+          </div>
+
+          <div class="form-group">
+            <label for="nik">Nomor Induk Kependudukan (NIK &mdash; 16 Digit):</label>
+            <input type="number" id="nik" name="nik" placeholder="Masukkan 16 digit NIK" maxlength="16" />
+            <p class="form-hint">⚠️ NIK harus tepat 16 angka, sesuai dengan KTP/KK.</p>
+          </div>
+
+          <div class="form-group">
+            <label for="tempat-lahir">Tempat Lahir:</label>
+            <input type="text" id="tempat-lahir" name="tempat-lahir" placeholder="Cth: Surabaya" />
+          </div>
+
+          <div class="form-group">
+            <label for="tgl-lahir">Tanggal Lahir:</label>
+            <input type="date" id="tgl-lahir" name="tgl-lahir" />
+          </div>
+
+          <div class="form-group">
+            <label for="asal-sekolah">Asal Sekolah (SMP/MTs):</label>
+            <input type="text" id="asal-sekolah" name="asal-sekolah" placeholder="Cth: SMP Negeri 1 Kediri" />
+          </div>
+
+          <div class="form-group">
+            <label for="jalur">Jalur Pendaftaran:</label>
+            <select id="jalur" name="jalur">
+              <option value="">-- Pilih Jalur --</option>
+              <option value="zonasi">Zonasi</option>
+              <option value="prestasi">Prestasi</option>
+              <option value="afirmasi">Afirmasi (Keluarga Tidak Mampu)</option>
+              <option value="mutasi">Perpindahan Tugas Orang Tua / Wali</option>
+            </select>
+            <p class="form-hint">Pilih jalur yang sesuai dengan kriteria dan dokumen pendukung Anda.</p>
+          </div>
+
+          <div class="form-group">
+            <label for="jurusan">Pilihan Jurusan / Program Studi:</label>
+            <select id="jurusan" name="jurusan">
+              <option value="">-- Pilih Jurusan --</option>
+              <optgroup label="Teknik Komputer dan Jaringan (TKJ)">
+                <option value="tkj-reguler">TKJ Reguler</option>
+                <option value="tkj-samsung">TKJ Kelas Industri Samsung (STI)</option>
+                <option value="tkj-axioo">TKJ Kelas Industri Axioo (ACP)</option>
+                <option value="tkj-mikrotik">TKJ Kelas MikroTik Academy</option>
+              </optgroup>
+
+              <optgroup label="Akuntansi & Keuangan">
+                <option value="akl-reguler">Akuntansi dan Keuangan Lembaga (AKL)</option>
+                <option value="akl-perbankan-syariah">Layanan Perbankan Syariah (LPS)</option>
+              </optgroup>
+
+              <optgroup label="Manajemen & Bisnis">
+                <option value="mplb-reguler">Manajemen Perkantoran & Layanan Bisnis (MPLB)</option>
+              </optgroup>
+
+              <optgroup label="Teknik Otomotif">
+                <option value="tbsm-reguler">Teknik & Bisnis Sepeda Motor (TBSM)</option>
+                <option value="tbsm-yamaha">TBSM Kelas Industri Yamaha</option>
+              </optgroup>
+            </select>
+            <p class="form-hint">Pastikan memilih jurusan yang sesuai dengan minat dan kemampuan Anda.</p>
+          </div>
+
+          <div class="form-group">
+            <label for="no-hp">Nomor WhatsApp Aktif:</label>
+            <input type="text" id="no-hp" name="no-hp" placeholder="Cth: 08123456789" />
+            <p class="form-hint">Nomor ini akan digunakan untuk informasi lebih lanjut dari panitia.</p>
+          </div>
+
+          <button type="button" class="btn-submit" onclick="handleSubmit()">
+             Kirim Pendaftaran
+          </button>
+
+        </form>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 <strong>SMK Negeri 1 Geger</strong>. Portal Resmi PPDB. Terakreditasi A.</p>
+  </footer>
+
+  <div id="toast"></div>
+  <script src="asset/javascript/script.js"></script>
+</body>
+</html>
